@@ -1,0 +1,18 @@
+# Python 
+__pycache__/ 
+*.pyc 
+*.pyo 
+*.pyd 
+.env 
+venv/ 
+.venv/ 
+# IDE 
+.vscode/ 
+.idea/ 
+# Наши эксперименты 
+sandbox/temp/ 
+sandbox/logs/*.log 
+results/*.json 
+# Системные 
+Thumbs.db 
+.DS_Store 
